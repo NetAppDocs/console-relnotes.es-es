@@ -244,7 +244,7 @@ En esta versión, NetApp Backup and Recovery presenta las siguientes mejoras par
 ** *Más detalles al seleccionar un volumen de origen*: la lista de volúmenes muestra ahora el tipo de volumen, el estilo de volumen, el tipo de SnapLock, la protección existente y el estado de la protección. La columna Protección existente es más ancha, por lo que puedes ver todos los indicadores de protección (instantánea, replicación y backup).
 
 
-* *Compatibilidad con la protección de volúmenes alojados en las regiones de Azure China*: ahora puedes realizar copias de seguridad de volúmenes ONTAP en Azure Blob storage en Azure China (21Vianet). Esta compatibilidad se aplica tanto a Cloud Volumes ONTAP como a los sistemas ONTAP on-premises. Las regiones de Commercial Azure y Azure Government no cambian.
+* *Compatibilidad con la protección de volúmenes alojados en la región Azure China North 3*: ahora puedes realizar copias de seguridad de volúmenes ONTAP en Azure Blob storage en la región Azure China North 3 (21Vianet). Esta compatibilidad se aplica tanto a Cloud Volumes ONTAP como a los sistemas ONTAP on-premises. Las regiones Commercial Azure y Azure Government no cambian.
 
 
 Para obtener más información sobre la protección de las cargas de trabajo de ONTAP Volumes, consulta https://docs.netapp.com/us-en/data-services-backup-recovery/prev-ontap-protect-overview.html["Descubre la protección de volúmenes de ONTAP con NetApp Backup and Recovery"^].
@@ -1430,50 +1430,4 @@ Para obtener más información, consulta la documentación de Azure:
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions/["La nube para las misiones del Gobierno de EE. UU."^]
 * https://azure.microsoft.com/en-us/explore/global-infrastructure/government/national-security["Azure Government Secret"^]
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions["Azure Government Top Secret"^]
-
-
-
-
-[[01-september-2026]]
-== 01 de septiembre de 2026
-
-
-
-[[storagegrid]]
-=== StorageGRID
-
-
-
-==== Compatibilidad con StorageGRID 12.1
-
-Ahora puedes gestionar tu sistema StorageGRID 12.1 desde NetApp Console.
-
-https://docs.netapp.com/us-en/storage-management-storagegrid/task-administer-storagegrid.html["Descubre cómo administrar StorageGRID utilizando la vista avanzada en NetApp Console"].
-
-
-
-[[31-august-2026]]
-== 31 de agosto de 2026
-
-
-
-[[disaster-recovery]]
-=== Recuperación ante desastres
-
-
-
-==== Mejor gestión de instantáneas de SnapMirror
-
-Ahora puedes activar la conmutación por error utilizando la instantánea más reciente, que es el método recomendado cuando no estás tomando una nueva instantánea.
-
-Al seleccionar una línea de base de instantáneas específica, las instantáneas de transferencia de SnapMirror quedan ocultas de forma predeterminada. Esto se debe a que pueden eliminarse durante la conmutación por error, lo que impediría volver a proteger la carga de trabajo tras la conmutación por error debido a un error de "no se ha encontrado ninguna instantánea común". Aun así, puedes usar estas instantáneas, pero tendrás que completar un mensaje de confirmación adicional para reconocer el riesgo.
-
-Para obtener más información, consulta link:https://docs.netapp.com/us-en/data-services-disaster-recovery/use/failover.html["Conmutación por error a un sitio remoto"^].
-
-
-
-==== Otras mejoras
-
-* Se han introducido pequeñas mejoras para aumentar la resiliencia del flujo de trabajo de conmutación por error de las pruebas.
-* Se ha corregido un error de validación al añadir un script.
 

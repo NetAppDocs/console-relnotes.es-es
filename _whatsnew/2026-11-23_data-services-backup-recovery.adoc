@@ -31,7 +31,7 @@ En esta versión, NetApp Backup and Recovery presenta las siguientes mejoras par
 ** *Más detalles al seleccionar un volumen de origen*: la lista de volúmenes muestra ahora el tipo de volumen, el estilo de volumen, el tipo de SnapLock, la protección existente y el estado de la protección. La columna Protección existente es más ancha, por lo que puedes ver todos los indicadores de protección (instantánea, replicación y backup).
 
 
-* *Compatibilidad con la protección de volúmenes alojados en las regiones de Azure China*: ahora puedes realizar copias de seguridad de volúmenes ONTAP en Azure Blob storage en Azure China (21Vianet). Esta compatibilidad se aplica tanto a Cloud Volumes ONTAP como a los sistemas ONTAP on-premises. Las regiones de Commercial Azure y Azure Government no cambian.
+* *Compatibilidad con la protección de volúmenes alojados en la región Azure China North 3*: ahora puedes realizar copias de seguridad de volúmenes ONTAP en Azure Blob storage en la región Azure China North 3 (21Vianet). Esta compatibilidad se aplica tanto a Cloud Volumes ONTAP como a los sistemas ONTAP on-premises. Las regiones Commercial Azure y Azure Government no cambian.
 
 
 Para obtener más información sobre la protección de las cargas de trabajo de ONTAP Volumes, consulta https://docs.netapp.com/us-en/data-services-backup-recovery/prev-ontap-protect-overview.html["Descubre la protección de volúmenes de ONTAP con NetApp Backup and Recovery"^].
