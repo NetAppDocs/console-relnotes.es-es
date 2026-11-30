@@ -692,4 +692,11 @@
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">El panel derecho de un sistema Google Cloud NetApp Volumes te permite ver sus volúmenes y acceder al sistema desde la NetApp Console.</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">26 noviembre 2026</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Compatibilidad con la protección de volúmenes alojados en la región Azure China North 3*: ahora puedes realizar copias de seguridad de volúmenes ONTAP en Azure Blob storage en la región Azure China North 3 (21Vianet). Esta compatibilidad se aplica tanto a Cloud Volumes ONTAP como a los sistemas ONTAP on-premises. Las regiones Commercial Azure y Azure Government no cambian.</block>
+  <block id="07c9285469e0d412a015459c6b074028" category="paragraph">Estas mejoras facilitan la creación de volúmenes.</block>
+  <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Crear un volumen en un pool de almacenamiento de Flex Unified</block>
+  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">Puedes crear un volumen en un pool de almacenamiento de Ready Flex Unified ONTAP desde Volumes Explorer. Esto te permite configurar el almacenamiento sin usar ONTAP CLI ni la API de REST.</block>
+  <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">Elige entre acceso a archivos o acceso de bloques. El acceso de bloques no está disponible si hay volúmenes grandes habilitados para el pool de almacenamiento.</block>
+  <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">La creación del volumen continúa incluso después de salir de la página. Si la creación falla, el error aparece en Tracker.</block>
+  <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">27 noviembre 2026</block>
 </blocks>
