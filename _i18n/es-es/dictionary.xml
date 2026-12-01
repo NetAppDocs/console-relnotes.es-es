@@ -713,4 +713,10 @@
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">En esta versión, NetApp Backup and Recovery presenta la siguiente mejora para las cargas de trabajo de Kubernetes:</block>
   <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*Soporte de disponibilidad general para recursos de entrehierro*: si ejecutas NetApp Backup and Recovery en una implementación local de NetApp Console, puedes detectar, proteger y restaurar recursos de Kubernetes de entrehierro. Esta función ya no está en vista previa y ahora está disponible de forma general para esta versión.</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">01 de diciembre de 2026</block>
+  <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console con soporte local</block>
+  <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery ya es compatible con NetApp Console local. NetApp Console local se ejecuta en tu propia infraestructura, por lo que tu equipo controla la implementación, la conectividad y las operaciones diarias.</block>
+  <block id="a08e1772db6b0ffd119a11de453463ad" category="paragraph">Con NetApp Console local, puedes ejecutar la recuperación ante desastres de on-premises a on-premises sin necesidad de implementar un agente de Console.</block>
+  <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">instalar NetApp Console local</block>
+  <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">Más información sobre la recuperación ante desastres</block>
+  <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">Para empezar a usar NetApp Console local, consulta <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>. Para conocer los requisitos específicos de Disaster Recovery, consulta <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>.</block>
 </blocks>
