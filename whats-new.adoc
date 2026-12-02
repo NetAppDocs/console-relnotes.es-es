@@ -1519,6 +1519,6 @@ Para obtener más información, consulta link:https://docs.netapp.com/us-en/data
 
 ==== Aviso de obsolescencia de la máquina virtual
 
-La función Virtual Machine quedará obsoleta en Digital Advisor en enero de 2027.
+947172fbf1812b374d2eb98557cca1c0
 
 Si tienes alguna pregunta o quieres enviarnos tus comentarios, mailto:ng-activeiq-feedback@netapp.com[contacta con el equipo de Active IQ].
