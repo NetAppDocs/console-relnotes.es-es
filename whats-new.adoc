@@ -71,6 +71,14 @@ Para obtener más información sobre cómo proteger las cargas de trabajo de Kub
 
 
 
+==== Cargas de trabajo de Oracle Database compatibles en la fase de disponibilidad general (GA)
+
+La compatibilidad con la carga de trabajo de Oracle Database ya no está en fase de vista previa y ahora está disponible de forma general (GA) en NetApp Backup and Recovery.
+
+Para obtener detalles sobre cómo proteger las cargas de trabajo de Oracle Database, consulta https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-oracle-protect-overview.html["Descubre cómo proteger las cargas de trabajo de Oracle Database con NetApp Backup and Recovery"^].
+
+
+
 [[disaster-recovery]]
 === Recuperación ante desastres
 
@@ -1511,6 +1519,6 @@ Para obtener más información, consulta link:https://docs.netapp.com/us-en/data
 
 ==== Aviso de obsolescencia de la máquina virtual
 
-La función «Máquina virtual» dejará de estar disponible en Digital Advisor en octubre de 2026.
+La función Virtual Machine quedará obsoleta en Digital Advisor en enero de 2027.
 
 Si tienes alguna pregunta o quieres enviarnos tus comentarios, mailto:ng-activeiq-feedback@netapp.com[contacta con el equipo de Active IQ].

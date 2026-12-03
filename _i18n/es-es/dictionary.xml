@@ -192,7 +192,6 @@
   <block id="c1c74cf0737facb2879b7e9d70e13707" category="cell">Ve a<block ref="f887ca45067fd52c2ee2854f67f70a25" category="inline-link-rx"></block>.</block>
   <block id="1e464951e7ffdbf5ba8f20ee5038f44f" category="section-title">17 de septiembre de 2026</block>
   <block id="9bb8a5cf038a4165b497e11d9718970b" category="cell">5.6.2 (31 de agosto de 2026)</block>
-  <block id="947172fbf1812b374d2eb98557cca1c0" category="paragraph">La función «Máquina virtual» dejará de estar disponible en Digital Advisor en octubre de 2026.</block>
   <block id="b97fde06b7b518f77d6af8b950fd42b8" category="doc">Compatibilidad con licencias basadas en la capacidad en implementaciones en modo privado</block>
   <block id="e7407e69cea5642ae9e0cd7198fe3213" category="paragraph">Ahora puedes implementar sistemas Cloud Volumes ONTAP en modo privado con licencias basadas en capacidad en AWS, Azure y Google Cloud.</block>
   <block id="5ac8ab42faf3d93a6c3b6ad39ea1d0cf" category="paragraph">NetApp solo admite el paquete Essentials para el modelo de licencia basado en capacidad en modo privado. Compra un paquete Essentials de Bring-Your-Own License (BYOL) basado en capacidad de NetApp y asígnalo a tu sistema durante la implementación. Los primeros 500 GiB de capacidad consumida no cuentan para los cargos de tu licencia. Puedes comprar paquetes adicionales a medida que crezcan los requisitos de tu carga de trabajo.</block>
@@ -719,4 +718,7 @@
   <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">instalar NetApp Console local</block>
   <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">Más información sobre la recuperación ante desastres</block>
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">Para empezar a usar NetApp Console local, consulta <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>. Para conocer los requisitos específicos de Disaster Recovery, consulta <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>.</block>
+  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">La función Virtual Machine quedará obsoleta en Digital Advisor en enero de 2027.</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">Cargas de trabajo de Oracle Database compatibles en la fase de disponibilidad general (GA)</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">La compatibilidad con la carga de trabajo de Oracle Database ya no está en fase de vista previa y ahora está disponible de forma general (GA) en NetApp Backup and Recovery.</block>
 </blocks>
