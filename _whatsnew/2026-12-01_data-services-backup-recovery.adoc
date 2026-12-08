@@ -30,7 +30,7 @@ Para obtener más información sobre la implementación local de NetApp Console,
 
 En esta versión, NetApp Backup and Recovery presenta la siguiente mejora para las cargas de trabajo de Kubernetes:
 
-* *Soporte de disponibilidad general para recursos de entrehierro*: si ejecutas NetApp Backup and Recovery en una implementación local de NetApp Console, puedes detectar, proteger y restaurar recursos de Kubernetes de entrehierro. Esta función ya no está en vista previa y ahora está disponible de forma general para esta versión.
+* *Compatibilidad de GA con recursos de entrehierro*: Si ejecutas NetApp Backup and Recovery en una implementación local de NetApp Console, puedes detectar, proteger y restaurar recursos de Kubernetes de entrehierro. Esta función ya no está en vista previa y ahora está disponible de forma general para esta versión.
 
 
 Para obtener más información sobre cómo proteger las cargas de trabajo de Kubernetes, consulta https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-kubernetes-protect-overview.html["Descubre cómo proteger las cargas de trabajo de Kubernetes con NetApp Backup and Recovery"^].
