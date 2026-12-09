@@ -118,4 +118,5 @@ Ahora puedes proteger tus volúmenes OCI NSS asignándoles una política de snap
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Política de SnapVault"]: asignar una política de Snapshot a un volumen o eliminarla.
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["Clonación de volúmenes"]: clonar un volumen para crear una copia de lectura/escritura del mismo con fines de prueba, sin que los usuarios tengan acceso a los datos de producción.
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["División de clones"]: separa un volumen clonado de su volumen primario cuando quieras que el clon se convierta en un volumen independiente.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/ransomware-protection.html["Protección contra ransomware"]: activa NetApp Autonomous Ransomware Protection with AI (ARP/AI) para detectar actividad anómala en los volúmenes, validar posibles ataques y recuperar datos a partir de snapshots.
 
