@@ -52,7 +52,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 [[google-cloud-netapp-volumes-enhancements]]
 === Mejoras de Google Cloud NetApp Volumes
 
-Estas mejoras facilitan la creación de volúmenes.
+Workload Factory incluye ahora las siguientes mejoras para facilitar la creación de volúmenes.
 
 
 
